@@ -16,7 +16,7 @@ export default function Login({ onLogin }) {
   return (
     <div className="login-page">
       <div className="login-card">
-        <div className="logo">𝕏</div>
+        <div className="logo">B</div>
         <h2>サインイン</h2>
         <form onSubmit={handleSubmit}>
           <input

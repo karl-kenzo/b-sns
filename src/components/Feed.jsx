@@ -30,7 +30,7 @@ export default function Feed({ user, onLogout }) {
   return (
     <div className="layout">
       <aside className="sidebar">
-        <div className="logo">𝕏</div>
+        <div className="logo">B</div>
         <nav>
           <div className="nav-item">🏠 ホーム</div>
         </nav>
